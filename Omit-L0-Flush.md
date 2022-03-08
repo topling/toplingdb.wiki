@@ -6,7 +6,7 @@
    1. MemTable 中的副本
    1. WAL Log 中的副本（WAL 一般不使用 Direct Write，从而在 PageCache 中）
    1. L0 SST 中（Flush 结束，新的 Version 产生，旧的 Version 还在使用中，L0 SST 在 PageCache 中）
-      * BlockCache，用新的 Version 访问数据，导致数据被加入 BlockCache（从而又多了一个副本）
+      * BlockCache，用新的 Version 访问数据，导致数据被加入 BlockCache（从而又多了一个副本，共 5 个副本）
    1. 某些情况下，用户业务层还会维护一个副本，此时最多就是 6 个副本
       * 这个副本超出了引擎的管控范围，不在讨论范围内
 
