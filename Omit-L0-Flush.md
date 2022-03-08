@@ -7,7 +7,7 @@
    1. WAL Log 中的副本（WAL 一般不使用 Direct Write，从而在 PageCache 中）
    1. L0 SST 中（Flush 结束，新的 Version 产生，旧的 Version 还在使用中，L0 SST 在 PageCache 中，因为 L0 Flush 很频繁，所以这样的新旧 Version 经常同时存在）
       * BlockCache，用新的 Version 访问数据，导致数据被加入 BlockCache（从而又多了一个副本，共 5 个副本）
-   1. 某些情况下，用户业务层还会维护一个副本，此时最多就是 6 个副本
+   1. 某些情况下，写入 WriteBatch 之前用户业务层还会维护一个副本，此时最多就是 6 个副本
       * 这个副本超出了引擎的管控范围，不在讨论范围内
 
 副本数多了最重要的不是浪费内存和磁盘空间（因为 L0 的数据总量并不大），而是浪费 CPU 和内存带宽，最最严重的是浪费 IO 带宽。
