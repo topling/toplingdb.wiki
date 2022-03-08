@@ -32,8 +32,8 @@
 1. 一个正在执行 `MemTab + L1` Compact 的 MemTab，此 MemTab 只读，不可写
 2. 一个活动中的可写的 MemTab
 
-具体策略上，一旦可写的 MemTab 达到尺寸限制，就可以执行 `MemTab + L1` Compact，如果此时上一个有 KeyRange 重叠的 `MemTab + L1` 或者 `L1 + L2` Compact 仍在执行中，L1就要主动卡顿甚至暂停一下了。所以：
-1. `MemTab + L1` Compact 最好是多线程执行，并且不做任何压缩
+具体策略上，一旦可写的 MemTab2 达到尺寸限制（这个限制应该很大，例如 10G），就需要产生新的 MemTab3，并执行 `MemTab2 + L1` Compact，如果此时上一个 `MemTab1 + L1` 仍在执行中，L1 就要主动卡顿甚至暂停一下了。所以：
+1. `MemTab + L1` Compact 最好是多线程执行，并且每个线程的数据量大致均等，也不做任何压缩
 1. 为了让后续的 `L1 + L2` Compact 尽可能并发，L1 的 SST 文件数目要尽量多一点，大小要尽量均匀一点
 
 这两个需求加到一起，就又需要 MemTab 有 GetRandomKeys 功能，以便在 `MemTab + L1` Compact 中可以将输入和输出数据都分得更细更均匀。
