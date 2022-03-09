@@ -17,6 +17,7 @@
    * 写 WAL Log 仍然用 write，便于排错
 1. 关闭 WAL Log 时，写入结束标记（EOF）并 truncate 到文件实际尺寸
 1. WAL Log 中 Key 内部及 Value 内部不能有 Padding（以便在用户空间直接通过 Slice 访问）
+   * RocksDB 当前的 WAL 中，当 KV 跨 Page 时，会填入 Padding
 1. WAL Log 中每个 WriteBatch 要有 checksum（至少 64 位）
    * 当进程挂掉时，WAL 中未完成的 WriteBatch 会发生 checksum 错误
    * Replay WAL 时，将 checksum 错误的认为是非正常的 EOF
