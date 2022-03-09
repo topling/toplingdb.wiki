@@ -1,7 +1,7 @@
 # 省略 L0 Flush
 1. L0 中的数据很新，即便 Flush 到了 SST，实际上一般都在内存中
 1. 在实际场景中，L0 Flush 之后，一般很快就会发生 L0->L1 Compact
-1. 在最坏情况下，L0 中的同一份数据会存在至少 4 个甚至 5 个副本，比如提交一个较大的 WriteBatch时，同一份数据有以下副本：
+1. 在最坏情况下，L0 中的同一份数据会存在至少存在 4 个甚至 5 个副本，比如提交一个较大的 WriteBatch时，同一份数据有以下副本：
    1. WriteBatch 中的副本
    1. MemTable 中的副本
    1. WAL Log 中的副本（WAL 一般不使用 Direct Write，从而在 PageCache 中）
