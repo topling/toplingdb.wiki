@@ -26,7 +26,7 @@
    * 借助每次 WriteBatch 之后保存的 WAL 偏移来跳到最后失败的那个 WriteBatch
    * 当然，如果 OS 和硬件无法信赖，那就只能 Replay 了，借助 checksum 来尽量恢复数据
 
-这样可以将副本减少到两个（WriteBatch 和 WAL，MemTab 中只是索引），注意，这里，最重要是节省了 CPU 和内存带宽的消耗，而不是内存空间，并且，数据写入 WAL 的速度是相对比较均匀的，而不是象 Flush 到 SST 那样的 IO 带宽尖刺。
+这样可以将副本减少到两个（WriteBatch 和 WAL，MemTab 中只是索引），注意，这里，最重要是节省了 IO 带宽，CPU 和内存带宽的消耗，而不是内存空间，并且，数据写入 WAL 的速度是相对比较均匀的，而不是象 Flush 到 SST 那样的 IO 带宽尖刺。
 
 ## 读放大也减少了
 省略 L0 Flush 之后，就只有 Compact，最初的 Compact 就是 MemTab+WAL 的组合体(简称 MemTab 吧) 与 L1 的 Compact。以这样的方式，最多就只需要两个 MemTab：
