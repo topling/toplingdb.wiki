@@ -396,9 +396,9 @@ Todis 部分指标[查看这里](https://github.com/topling/todis/wiki/Grafana-%
 
 | 序号 | 监控项        | 含义                                                         |
 | ---- | ------------- | ------------------------------------------------------------ |
-| 196  | write bytes   | rocksdb.bytes.written rocksdb.wal.bytes rocksdb.flush.write.bytes 的相关速率，具体看图表 label。 |
-| 197  | write batch   | rocksdb.write.self rocksdb.write.other rocksdb.write.wal 的相关速率，具体看图表 label。 |
-| 198  | compact write | rocksdb.compact.write.bytes rocksdb.lcompact.write.bytes.raw rocksdb.remote.compact.write.bytes rocksdb.dcompact.write.bytes.raw 的相关速率，具体看图表 label。 |
-| 199  | compact read  | rocksdb.compact.read.bytes rocksdb.remote.compact.read.bytes 的相关速率，具体看图表 label。 |
-| 200  | superversion  | rocksdb.number.superversion_acquires rocksdb.number.superversion_releases rocksdb.number.superversion_cleanups 的相关速率，具体看图表 label。 |
+| 196  | write bytes   | rocksdb.bytes.written<br/>rocksdb.wal.bytes<br/>rocksdb.flush.write.bytes<br/>的相关速率，具体看图表 label。 |
+| 197  | write batch   | rocksdb.write.self<br/>rocksdb.write.other<br/>rocksdb.write.wal<br/>的相关速率，具体看图表 label。 |
+| 198  | compact write | rocksdb.compact.write.bytes<br/>rocksdb.lcompact.write.bytes.raw<br/>rocksdb.remote.compact.write.bytes<br/>rocksdb.dcompact.write.bytes.raw<br/>的相关速率，具体看图表 label。 |
+| 199  | compact read  | rocksdb.compact.read.bytes<br/>rocksdb.remote.compact.read.bytes<br/>的相关速率，具体看图表 label。 |
+| 200  | superversion  | rocksdb.number.superversion_acquires<br/>rocksdb.number.superversion_releases<br/>rocksdb.number.superversion_cleanups<br/>的相关速率，具体看图表 label。 |
 
