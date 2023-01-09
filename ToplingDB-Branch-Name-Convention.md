@@ -1,3 +1,5 @@
+We added many features and enhanced RocksDB greatly, but we realize these goals in a *minimum code change* way, thus minimum the **test** efforts and evolve with upstream RocksDB over time.
+
 We merges ToplingDB changes to upstream RocksDB periodically, we names ToplingDB branch name in a consistency way, let us list all ToplingDB branches:
 ```bash
 git branch | grep sideplugin
