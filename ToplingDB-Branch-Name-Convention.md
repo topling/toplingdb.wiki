@@ -1,4 +1,4 @@
-We added many features and enhanced RocksDB greatly, but we realize these goals in a *minimum code change* way, thus minimum the **test** efforts and evolve with upstream RocksDB over time.
+We added many features and enhancements to RocksDB, but we realize these goals in a **minimum code change** way, thus minimum the **test** efforts and evolve with upstream RocksDB over time.
 
 Periodically, we merges ToplingDB changes to upstream RocksDB, because our changes are much less than upstream between different version.
 > Our code changes are designed to be minimal different to upstream RocksDB, merge by this way minimize change conflicts.
