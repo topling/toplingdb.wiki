@@ -37,4 +37,4 @@ Hash    | Hash of the lastest upstream RocksDB commit for this ToplingDB branch
 
 We can get `Date` by `git branch **Hash**`, but that's vebose, we copy `Date` to branch name for straight forward.
 
-The `Hash` part identify the base version of upstream RocksDB, with `Hash`, we can easily compare with upstream by `git diff -w **Hash**`
+The `Hash` part identify the base version of upstream RocksDB, with `Hash`, we can easily compare with upstream by <code>git diff -w <b>Hash</b></code>
