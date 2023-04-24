@@ -36,7 +36,7 @@ sideplugin | 7.06.0 | 2022-07-26 | 84e9b6ee
 
 Part    | Description
 --------|-------------
-Version | Upstream RocksDB version, Major.Minor.Patch, `Minor` use 2 digit, such as `01`, `04`, `06`, `10`, branch list can be pretty sorted
+Version | Upstream RocksDB version, Major.Minor.Patch, `Minor` use 2 digit, such as `01`, `04`, `06`, `10`, thus branch list can be pretty sorted
 Date    | Date of the lastest upstream RocksDB commit for this ToplingDB branch
 Hash    | Hash of the lastest upstream RocksDB commit for this ToplingDB branch
 
