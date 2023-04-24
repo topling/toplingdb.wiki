@@ -18,7 +18,7 @@ git branch | grep sideplugin
 * sideplugin-7.10.0-2022-12-21-bec42648
 ```
 
-Now we disassembler the branch name:
+Now we disassembler the branch name(**Bold is active branch**):
 sideplugin |Version | Date       | Hash
 -----------|--------|------------|---------
 sideplugin | 6.20.3 | 2021-05-05 | 8608d75d
@@ -30,7 +30,7 @@ sideplugin | 6.28.0 | 2021-12-30 | 677d2b4a
 sideplugin | 7.01.0 | 2022-03-28 | a5e51305
 sideplugin | 7.04.0 | 2022-06-10 | 415200d7
 sideplugin | 7.06.0 | 2022-07-26 | 84e9b6ee
-sideplugin | 7.10.0 | 2022-12-21 | bec42648
+**sideplugin** | **7.10.0** | **2022-12-21** | **bec42648**
 
 **Each part of branch names:**
 
