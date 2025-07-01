@@ -1,3 +1,8 @@
+# 该功能已经实现
+设置方式，在 yaml/json 中设置([以 db_bench 为例](https://github.com/topling/rockside/blob/master/sample-conf/db_bench_enterprise.yaml))：
+1. DBOptions.memtable_as_log_index 设为 true
+1. MemTableFactory 使用 `CSPPMemTab` 并将 convert_to_sst 设为 kFileMmap
+
 # 省略 L0 Flush
 1. L0 中的数据很新，即便 Flush 到了 SST，实际上一般都在内存中
 1. 在实际场景中，L0 Flush 之后，一般很快就会发生 L0->L1 Compact
