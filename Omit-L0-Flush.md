@@ -4,7 +4,6 @@
 1. MemTableFactory 使用 `CSPPMemTab` 并将 convert_to_sst 设为 kFileMmap
 ----
 # 以下为 2022 年的原始计划
-----
 
 # 省略 L0 Flush
 1. L0 中的数据很新，即便 Flush 到了 SST，实际上一般都在内存中
