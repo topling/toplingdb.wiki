@@ -1,7 +1,7 @@
 # 该功能已经实现
 设置方式，在 yaml/json 中设置([以 db_bench 为例](https://github.com/topling/rockside/blob/master/sample-conf/db_bench_enterprise.yaml))：
 1. DBOptions.memtable_as_log_index 设为 true
-1. MemTableFactory 使用 `CSPPMemTab` 并将 convert_to_sst 设为 kFileMmap
+1. MemTableFactory 使用 `CSPPMemTab` 并将 convert_to_sst 设为 kFileMmap 或 kDumpMem
 ----
 # 以下为 2022 年的原始计划
 
